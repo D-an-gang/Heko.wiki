@@ -1,7 +1,7 @@
 # HEKO THE DB GUIDE 📔📔
 Database sẽ được layout như sau:
 
-![Mọi chuyện không phải như m nghĩ đâu sơn ạ](https://github.com/D-an-gang/Heko/assets/63735689/11dd9ed4-4bd6-43ea-8ff3-5e1db8199fd6)
+![Mọi chuyện không hề như mày nghĩ đâu sơn ạ 😭😭😭](https://github.com/D-an-gang/Heko/assets/63735689/4d94b89f-1252-4fde-9622-2cb2b0bd0849)
 
 ## Diagram code 👀👀
 ``` 
@@ -34,12 +34,20 @@ Table books {
 Table chapters {
   id integer [primary key]
   title varchar
-  book_id integer
+  volume_id integer
   content string [note: 'Content of chapter']
   created_at timestamp
 }
+//collection volumn
+Table volume {
+  id string
+  title varchar
+  book_id integer
+}
 
-Ref: chapters.book_id < books.id
+
+Ref: volume.book_id < books.id
+Ref: chapters.volume_id < volume.id
 Ref: bookShelf.user_id < users.id
 Ref: "bookShelf"."book_id" > "books"."id"
 //Mỗi khi chap mới, tự tăng unread của bookshelf
