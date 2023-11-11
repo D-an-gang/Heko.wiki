@@ -1,8 +1,7 @@
 # HEKO THE DB GUIDE 📔📔
 Database sẽ được layout như sau:
 
-![Mọi chuyện không hề như mày nghĩ đâu sơn ạ 😭😭😭](https://github.com/D-an-gang/Heko/assets/63735689/4d94b89f-1252-4fde-9622-2cb2b0bd0849)
-
+![Mọi chuyện không hề như mày nghĩ đâu sơn ạ 😭😭😭](https://github.com/D-an-gang/Heko/assets/63735689/088d061d-9da1-4827-ac4f-720d07feac87)
 ## Diagram code 👀👀
 ``` 
 //collection bookshelf
@@ -26,6 +25,7 @@ Table books {
   author string
   description string
   chapters_number integer
+  book_cover string
   last_update timestamp
   created_at timestamp
   genre string //romance;fantasy;yuri----> slice truoc khi parse sang UI
@@ -43,6 +43,7 @@ Table volume {
   id string
   title varchar
   book_id integer
+  cover string
 }
 
 
